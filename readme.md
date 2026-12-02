@@ -16,7 +16,7 @@ A clean, dark-mode memory card matching game built with vanilla HTML, CSS, and J
 
 \- \*\*Instant Restart:\*\* Reset and reshuffle the board with one click.
 
-
+[click to view](https://minshida-latheef.github.io/flipmatch-game/)
 
 \## Getting Started
 
